@@ -1,9 +1,12 @@
-TEST v48y  (both players need v48y - push it, then start coop_start.exe on the laptop)
+TEST v48z  (both players need v48z - push it, then start coop_start.exe on the laptop)
 
-1. Larvae. Stand together. P1 uses a queen on a group: P2 sees the zombies convulse and the larvae come out. Then P2 uses one.
-2. Held items. Stand together near zombies eating meat / arms. Wait 3 seconds, then compare 5 of them on both screens.
-   Walk so that P2 is the closer one, wait 5 seconds, compare again.
-   Look for: meat lying in piles on the ground, or arms popping in and out. Neither should happen.
-3. Pause. P1 pauses for 15 seconds next to P2: the name stays, "(paused)" is under it, gone a second after unpausing. Then P2.
-   Once with a player on low health (blocks shown): "(paused)" sits under the blocks.
-4. Quick check that hits still look right: kill a few zombies with a gun, a car and the helicopter.
+1. Rockets (Willamette). Stand under a street sign, then under a light pole. Fire level at zombies: it flies on.
+   Fire down at the ground, at a wall and at a car: it goes off there.
+2. Far zombies (Willamette). P1 stands still. P2 runs a long way through the streets, 2 minutes. P2 watches
+   zombies ahead and to the sides: no zombie should flick back and forth. Then P1 runs, P2 stands.
+3. Halls (Leisure Park). P1 kills all three alone while P2 is in another area. P2 walks in: no name tag, no rifle in the middle.
+4. Busy moment. Both shoot into the same crowd with machine guns / a car for 1 minute.
+5. Items. Break glass, take and drop 10 items, leave both ways, come back: the same on both screens.
+6. Trees. Willamette has its 3D trees again on P1.
+7. Still open from v48y: larvae for P2; 5 zombies' held items compared; (paused) under the name.
+8. One long run, 45 minutes or more, with travel, deaths and joining again.
