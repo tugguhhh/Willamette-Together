@@ -1,0 +1,496 @@
+# New areas' survivors and psychopaths (co-op mod v35c). Set in stone (generated once, seed 32024). Both players need the same file.
+# They appear when the area is entered during their window (00:00-06:59, 07:00-18:59, 19:00-23:59, Infinity days 1-8), every visit
+# in that window until killed (then gone for the session, in both games). person = key class look hp held-item [drops ...] name
+person sid 03 npc9a 600 60 Sid Carmack
+person mark 4d npc96 500 4 Mark Quemada
+person freddie 05 npc9cg 500 52 Freddie May
+person james 07 npc99 500 75 James Ramsey
+person barnaby 0d npc84 800 60 Russell Barnaby
+person connie 08 evh000 400 4 Connie
+person ed 00 evh004 600 134 Ed DeLuca
+person jessie 01 npc81 400 75 d220 Jessie McCarney
+person npc00 00 - 400 4 Burt Thompson
+person npc01 01 - 400 79 Heather Tompkins
+person npc02 02 - 400 76 Natalie Meyer
+person npc03 03 - 400 75 Gordon Stalworth
+person npc04 04 - 400 60 Aaron Swoop
+person npc05 05 - 400 16 Jeff Meyer
+person npc06 06 - 400 36 Pamela Tompkins
+person npc07 07 - 400 51 Kindell Johnson
+person npc08 08 - 400 7 Jolie Wu
+person npc09 09 - 400 33 Rachel Decker
+person npc0b 0b - 400 79 Ronald Shiner
+person npc0c 0c - 400 76 Leah Stein
+person npc0d 0d - 400 75 David Bailey
+person x0e 00 npc0e 400 79 Floyd
+person x0f 03 npc0f 400 76 Yuu
+person x10 04 npc10 400 75 Shinji
+person x11 01 npc11 400 60 Tonya
+person x12 05 npc12 400 16 Ross
+person x13 07 npc13 400 36 Wayne
+person x14 0b npc14 400 51 Bill
+person x15 02 npc15 400 7 Sally
+person x16 0d npc16 400 33 Nick
+person x17 00 npc17 400 4 Leroy
+person x18 06 npc18 400 79 Simone
+person x19 03 npc19 400 76 Gil
+person x1a 04 npc1a 400 75 Brett
+person x1b 05 npc1b 400 60 Jonathan
+person x1d 08 npc1d 400 16 Alyssa
+person x1fg 09 npc1f 400 36 Sophie
+person x20g 0c npc20 400 51 Jennifer
+person x40g 07 npc40 400 7 Ray
+person x42g 0b npc42 400 33 Nathan
+person x44g 01 npc44 400 4 Michelle
+person x45 02 npc45 400 79 Cheryl
+person x46g 06 npc46 400 76 Beth
+person x4c 0d npc4c 400 75 Josh
+person x4d 08 npc4d 400 60 Barbara
+person x4e 00 npc4e 400 16 Rich
+person x4fg 09 npc4f 400 36 Mindy
+person x50g 0c npc50 400 51 Debbie
+person x52g 03 npc52 400 7 Tad
+person x54 04 npc54 400 33 Greg
+person x56g 01 npc56 400 4 Kay
+person x57 02 npc57 400 79 Lilly
+person x59 06 npc59 400 76 Kelly
+person x5a 08 npc5a 400 75 Janet
+person x90g 05 npc90 400 60 Ryan
+person x91g 07 npc91 400 16 Chris
+person x92 0b npc92 400 36 Todd
+person x93 0d npc93 400 51 Brian
+person x94 09 npc94 400 7 Dana
+person x95 0c npc95 400 33 Verlene
+person x97 01 npc97 400 4 Kathy
+person x98 00 npc98 400 79 Alan
+# spawn: day hhmm area x y z kind who   (kind s = survivor, p = psychopath class, z = Zombie Brad)
+spawn 1 0000 0x801 3600.0 80.0 0.0 s x18
+spawn 1 0000 0xB00 -50.0 -2370.0 -18750.0 s x59
+spawn 1 0000 0xB00 150.0 -2370.0 -15750.0 p uEm4b
+spawn 1 0000 0xB00 -250.0 -1970.0 -10950.0 s x4d
+spawn 1 0000 0xB01 -150.0 -3770.0 -30250.0 s x54
+spawn 1 0000 0xB02 -1050.0 -4970.0 -38650.0 p uEm4f
+spawn 1 0000 0x500 -19910.0 720.0 -23152.3 s x11
+spawn 1 0700 0x801 12600.0 80.0 -8400.0 s x91g
+spawn 1 0700 0x801 9600.0 100.0 -1200.0 p uEm49
+spawn 1 0700 0x11F 12250.0 2.0 33550.0 s npc01
+spawn 1 0700 0xB00 -50.0 -2370.0 -21950.0 s x0f
+spawn 1 0700 0xB00 50.0 -1970.0 -15150.0 s npc06
+spawn 1 0700 0xB01 50.0 -4470.0 -32750.0 s x12
+spawn 1 0700 0xB02 -850.0 -4870.0 -38750.0 s x1b
+spawn 1 0700 0xB02 1050.0 -4970.0 -38450.0 s x42g
+spawn 1 0700 0xB02 -50.0 -4970.0 -36650.0 p uEm48
+spawn 1 0700 0xB03 17750.0 -5070.0 -48050.0 s x95
+spawn 1 0700 0xB03 11850.0 -5070.0 -47150.0 s x11
+spawn 1 0700 0xB03 13750.0 -5170.0 -47350.0 s npc0b
+spawn 1 0700 0x504 7950.0 0.5 -11350.0 s x4e
+spawn 1 0700 0x500 -22795.0 500.0 -23383.5 s x98
+spawn 1 1900 0x801 10200.0 80.0 0.0 p uEm53
+spawn 1 1900 0x801 10200.0 75.0 -6000.0 s mark
+spawn 1 1900 0x801 10320.0 75.0 -6000.0 s x4d
+spawn 1 1900 0xB00 -50.0 -2370.0 -20150.0 s npc04
+spawn 1 1900 0xB00 150.0 -2170.0 -18250.0 s npc0d
+spawn 1 1900 0xB01 -250.0 -3170.0 -27650.0 p uEm46
+spawn 1 1900 0xB02 50.0 -4970.0 -34850.0 s james
+spawn 1 1900 0xB03 8750.0 -5170.0 -49550.0 s x40g
+spawn 1 1900 0x504 7850.0 0.5 -11150.0 s x42g
+spawn 1 1900 0x504 8750.0 0.5 -11450.0 s x0e
+spawn 2 0000 0x801 12000.0 76.0 -12000.0 p uEm44
+spawn 2 0000 0x801 22200.0 50.0 -12000.0 s npc0d
+spawn 2 0000 0x801 22320.0 50.0 -12000.0 s x4c
+spawn 2 0000 0x801 17400.0 50.0 -600.0 s mark
+spawn 2 0000 0x801 17520.0 50.0 -600.0 s x40g
+spawn 2 0000 0x11F 16350.0 2.0 35050.0 s x59
+spawn 2 0000 0xB00 -50.0 -2370.0 -21850.0 s x1a
+spawn 2 0000 0xB00 50.0 -1770.0 -10750.0 p uEm4a
+spawn 2 0000 0xB00 -150.0 -1970.0 -12250.0 s freddie
+spawn 2 0000 0xB01 -50.0 -3570.0 -29350.0 s x0e
+spawn 2 0000 0xB02 -150.0 -5070.0 -40850.0 s x12
+spawn 2 0000 0xB03 7050.0 -5270.0 -47550.0 s npc06
+spawn 2 0000 0xB03 9150.0 -5170.0 -46650.0 s x15
+spawn 2 0000 0xB03 5950.0 -5170.0 -47850.0 s x54
+spawn 2 0000 0x504 8650.0 0.5 -10750.0 s x19
+spawn 2 0000 0x504 7950.0 0.5 -11550.0 s x1d
+spawn 2 0000 0x500 -21874.3 500.0 -22052.7 s x5a
+spawn 2 0000 0x500 -20540.0 500.0 -22572.4 s x42g
+spawn 2 0700 0x801 20400.0 50.0 -7800.0 p uEm47
+spawn 2 0700 0x801 19200.0 50.0 -10800.0 s x13
+spawn 2 0700 0x801 19320.0 50.0 -10800.0 s x50g
+spawn 2 0700 0xB00 -50.0 -2370.0 -19850.0 s npc07
+spawn 2 0700 0xB01 -250.0 -4470.0 -32850.0 s npc03
+spawn 2 0700 0xB02 1050.0 -4970.0 -38750.0 s npc0b
+spawn 2 0700 0xB02 250.0 -5070.0 -39350.0 s x15
+spawn 2 0700 0xB02 -1050.0 -4970.0 -38250.0 s x92
+spawn 2 0700 0xB03 7750.0 -5170.0 -48950.0 s x1a
+spawn 2 0700 0xB03 6150.0 -5170.0 -47550.0 s x56g
+spawn 2 0700 0xB03 7450.0 -5270.0 -48050.0 s npc0c
+spawn 2 0700 0x504 8350.0 0.5 -11450.0 p uEm45
+spawn 2 0700 0x504 7950.0 0.5 -10450.0 s npc00
+spawn 2 0700 0x500 -20540.0 500.0 -22572.4 s x40g
+spawn 2 1900 0x801 24600.0 50.0 -15600.0 s x14
+spawn 2 1900 0x801 24720.0 50.0 -15600.0 s npc0c
+spawn 2 1900 0x801 24540.0 50.0 -15490.0 s x59
+spawn 2 1900 0x11F 12850.0 2.0 35450.0 s x92
+spawn 2 1900 0xB00 650.0 -2370.0 -21050.0 p uEm4f
+spawn 2 1900 0xB02 50.0 -4970.0 -34950.0 s x40g
+spawn 2 1900 0xB03 6650.0 -5170.0 -47350.0 s x10
+spawn 2 1900 0xB03 6750.0 -5270.0 -48250.0 s connie
+spawn 2 1900 0x504 8350.0 0.5 -11250.0 s x93
+spawn 2 1900 0x504 8150.0 0.5 -10250.0 s x1d
+spawn 2 1900 0x500 -21934.5 500.0 -21927.7 s x20g
+spawn 2 1900 0x500 -17555.0 500.0 -25145.0 s npc07
+spawn 2 1900 0x500 -19927.1 720.0 -23012.1 s ed
+spawn 3 0000 0x801 -19200.0 50.0 -13200.0 s barnaby
+spawn 3 0000 0x801 -19080.0 50.0 -13200.0 s x94
+spawn 3 0000 0x801 18000.0 100.0 -1200.0 p uEm54
+spawn 3 0000 0x801 25800.0 76.0 -8400.0 s x5a
+spawn 3 0000 0xB00 50.0 -1970.0 -14750.0 s mark
+spawn 3 0000 0xB00 150.0 -1970.0 -11850.0 s x16
+spawn 3 0000 0xB00 250.0 -1970.0 -6950.0 s x44g
+spawn 3 0000 0xB01 50.0 -2770.0 -26050.0 s npc0d
+spawn 3 0000 0xB01 50.0 -3870.0 -30950.0 s ed
+spawn 3 0000 0x504 8150.0 0.5 -10350.0 s npc0b
+spawn 3 0000 0x504 8750.0 0.5 -11150.0 s x4e
+spawn 3 0000 0x500 -19928.0 720.0 -23087.3 s npc04
+spawn 3 0000 0x500 -22669.7 500.0 -25487.9 s x1d
+spawn 3 0700 0x801 19200.0 50.0 -9000.0 s x1fg
+spawn 3 0700 0x801 19320.0 50.0 -9000.0 s x92
+spawn 3 0700 0x801 19140.0 50.0 -8890.0 s npc0c
+spawn 3 0700 0x801 25800.0 80.0 -7200.0 s connie
+spawn 3 0700 0x801 25920.0 80.0 -7200.0 s npc0b
+spawn 3 0700 0x11F 15850.0 2.0 31450.0 p uEm48
+spawn 3 0700 0x11F 22150.0 2.0 32250.0 s npc08
+spawn 3 0700 0xB00 -150.0 -2370.0 -16750.0 s x10
+spawn 3 0700 0xB00 750.0 -2370.0 -21050.0 s x52g
+spawn 3 0700 0xB00 50.0 -2170.0 -18350.0 s x13
+spawn 3 0700 0xB01 -250.0 -4670.0 -33550.0 s x50g
+spawn 3 0700 0xB01 50.0 -4370.0 -32550.0 s x40g
+spawn 3 0700 0xB03 8550.0 -5170.0 -46150.0 s npc05
+spawn 3 0700 0x500 -21867.2 500.0 -21991.6 s npc06
+spawn 3 0700 0x500 -19949.7 720.0 -23010.5 s x15
+spawn 3 1900 0x801 15600.0 80.0 2400.0 s x5a
+spawn 3 1900 0x801 6600.0 50.0 -12000.0 p uEm46
+spawn 3 1900 0x801 21600.0 50.0 -9600.0 s barnaby
+spawn 3 1900 0x11F 12350.0 2.0 35050.0 s npc00
+spawn 3 1900 0x11F 12350.0 2.0 31050.0 s x20g
+spawn 3 1900 0xB00 250.0 -2370.0 -18950.0 p uEm53
+spawn 3 1900 0xB00 50.0 -1970.0 -12850.0 s x0f
+spawn 3 1900 0xB00 50.0 -1770.0 -11150.0 s x42g
+spawn 3 1900 0xB01 150.0 -3970.0 -31350.0 s npc01
+spawn 3 1900 0xB02 -950.0 -4970.0 -38950.0 p uEm44
+spawn 3 1900 0xB02 50.0 -4970.0 -37250.0 s x18
+spawn 3 1900 0x504 7750.0 0.5 -10950.0 s x1b
+spawn 3 1900 0x504 8650.0 0.5 -11050.0 s x54
+spawn 3 1900 0x500 -22734.6 500.0 -22705.0 s npc08
+spawn 3 1900 0x500 -19910.0 720.0 -23152.3 s x1fg
+spawn 4 0000 0x801 600.0 80.0 -5400.0 s x13
+spawn 4 0000 0x801 -7200.0 80.0 2400.0 p uEm4b
+spawn 4 0000 0x801 19200.0 80.0 1200.0 s freddie
+spawn 4 0000 0x11F 22150.0 2.0 32150.0 s x1d
+spawn 4 0000 0x11F 12250.0 2.0 34950.0 p uEm47
+spawn 4 0000 0x11F 15450.0 2.0 34150.0 s npc06
+spawn 4 0000 0xB00 -50.0 -1970.0 -7050.0 s x54
+spawn 4 0000 0xB02 50.0 -4970.0 -34650.0 s x92
+spawn 4 0000 0xB02 -50.0 -4970.0 -36750.0 s x0e
+spawn 4 0000 0xB02 812.1 -5100.0 -41028.2 s x5a
+spawn 4 0000 0xB03 17550.0 -5070.0 -48050.0 s james
+spawn 4 0000 0x504 8450.0 0.5 -11150.0 s x93
+spawn 4 0000 0x500 -20127.3 500.0 -22635.1 s x16
+spawn 4 0000 0x500 -21874.3 500.0 -22052.7 s npc05
+spawn 4 0000 0x500 -17581.2 500.0 -25058.0 s x14
+spawn 4 0700 0x801 16800.0 50.0 -13200.0 s x4e
+spawn 4 0700 0x801 16920.0 50.0 -13200.0 s x59
+spawn 4 0700 0x801 20400.0 50.0 -12000.0 s x1a
+spawn 4 0700 0xB00 -350.0 -2370.0 -19450.0 s x1b
+spawn 4 0700 0xB00 50.0 -2370.0 -17150.0 s x17
+spawn 4 0700 0xB01 50.0 -2670.0 -25950.0 s npc01
+spawn 4 0700 0xB02 -1050.0 -4970.0 -39350.0 s x15
+spawn 4 0700 0xB03 5450.0 -5070.0 -45050.0 s npc02
+spawn 4 0700 0xB03 13050.0 -5270.0 -49550.0 s x44g
+spawn 4 0700 0x500 -19910.0 720.0 -23152.3 s x94
+spawn 4 0700 0x500 -20335.0 500.0 -22100.0 s ed
+spawn 4 0700 0x500 -17713.1 500.0 -25145.0 s x4c
+spawn 4 1900 0x801 18000.0 50.0 600.0 s x45
+spawn 4 1900 0x801 18120.0 50.0 600.0 s x10
+spawn 4 1900 0x801 25200.0 50.0 1800.0 s x90g
+spawn 4 1900 0x801 -7800.0 80.0 -7200.0 s x93
+spawn 4 1900 0x11F 13350.0 2.0 36650.0 s x19
+spawn 4 1900 0x11F 15150.0 2.0 33050.0 s x13
+spawn 4 1900 0xB00 -150.0 -1970.0 -7150.0 s x1b
+spawn 4 1900 0xB02 50.0 -5070.0 -39050.0 s x42g
+spawn 4 1900 0xB02 -1050.0 -4970.0 -39550.0 s npc09
+spawn 4 1900 0xB02 250.0 -4970.0 -40850.0 s x17
+spawn 4 1900 0xB03 14950.0 -5270.0 -48150.0 s x12
+spawn 4 1900 0xB03 10550.0 -5070.0 -49050.0 s x44g
+spawn 4 1900 0xB03 7050.0 -5270.0 -47750.0 s npc06
+spawn 4 1900 0x504 8150.0 0.5 -10850.0 s x4d
+spawn 4 1900 0x504 7650.0 0.5 -10050.0 s x4c
+spawn 4 1900 0x500 -21886.2 500.0 -21961.8 s freddie
+spawn 4 1900 0x500 -22652.4 500.0 -25421.3 s james
+spawn 5 0000 0x801 20400.0 50.0 -9000.0 s x42g
+spawn 5 0000 0x801 20520.0 50.0 -9000.0 s npc04
+spawn 5 0000 0x11F 14250.0 2.0 35250.0 s barnaby
+spawn 5 0000 0x11F 13350.0 2.0 36350.0 s npc08
+spawn 5 0000 0xB00 50.0 -1970.0 -13250.0 s npc06
+spawn 5 0000 0xB01 150.0 -4370.0 -32350.0 s x1fg
+spawn 5 0000 0xB01 50.0 -2870.0 -26450.0 s npc09
+spawn 5 0000 0xB02 -1050.0 -4970.0 -38150.0 p uEm4f
+spawn 5 0000 0xB02 150.0 -4970.0 -35150.0 s x57
+spawn 5 0000 0xB02 -450.0 -5070.0 -41150.0 s x44g
+spawn 5 0000 0xB03 6350.0 -5070.0 -48550.0 s x15
+spawn 5 0000 0xB03 6850.0 -5270.0 -47350.0 s npc05
+spawn 5 0000 0x504 7950.0 0.5 -10450.0 s ed
+spawn 5 0000 0x500 -20335.0 500.0 -22145.0 s x4fg
+spawn 5 0700 0x801 -9600.0 80.0 -10800.0 p uEm44
+spawn 5 0700 0x801 9600.0 77.0 -7800.0 s x54
+spawn 5 0700 0x11F 15150.0 2.0 33050.0 s x1a
+spawn 5 0700 0x11F 13450.0 2.0 36750.0 s npc05
+spawn 5 0700 0x11F 12150.0 2.0 34950.0 s npc0d
+spawn 5 0700 0xB00 -150.0 -1970.0 -11950.0 p uEm53
+spawn 5 0700 0xB00 -150.0 -2170.0 -18250.0 s x95
+spawn 5 0700 0xB00 50.0 -2370.0 -21350.0 s x10
+spawn 5 0700 0xB01 -50.0 -3870.0 -30450.0 p uEm54
+spawn 5 0700 0xB02 -50.0 -4970.0 -37050.0 s x0e
+spawn 5 0700 0xB02 -950.0 -4970.0 -38150.0 s x5a
+spawn 5 0700 0xB02 22.4 -5200.0 -39748.7 s sid
+spawn 5 0700 0x504 7650.0 0.5 -10350.0 s x52g
+spawn 5 0700 0x500 -21886.2 500.0 -21961.8 s x13
+spawn 5 0700 0x500 -19910.0 720.0 -23152.3 s x91g
+spawn 5 1900 0x801 -3000.0 50.0 -600.0 s x92
+spawn 5 1900 0x801 -2880.0 50.0 -600.0 s x40g
+spawn 5 1900 0x801 -3060.0 50.0 -490.0 s x52g
+spawn 5 1900 0x11F 13550.0 2.0 36550.0 s x59
+spawn 5 1900 0xB00 50.0 -2370.0 -20750.0 s x13
+spawn 5 1900 0xB00 -150.0 -1970.0 -7250.0 s mark
+spawn 5 1900 0xB02 -50.0 -5070.0 -39450.0 s x18
+spawn 5 1900 0x500 -22652.4 500.0 -25421.3 s x95
+spawn 6 0000 0x801 24000.0 80.0 1800.0 s npc06
+spawn 6 0000 0x11F 17550.0 2.0 37350.0 s x1d
+spawn 6 0000 0x11F 15550.0 2.0 34550.0 p uEm4b
+spawn 6 0000 0x11F 22350.0 2.0 32550.0 s x17
+spawn 6 0000 0xB00 -50.0 -2370.0 -23650.0 s x40g
+spawn 6 0000 0xB00 150.0 -1970.0 -6850.0 s mark
+spawn 6 0000 0xB00 150.0 -1970.0 -13650.0 s x92
+spawn 6 0000 0xB01 -50.0 -4470.0 -32950.0 s x93
+spawn 6 0000 0xB01 -50.0 -3170.0 -27650.0 s x42g
+spawn 6 0000 0xB02 50.0 -4970.0 -34950.0 s npc0d
+spawn 6 0000 0xB02 950.0 -4970.0 -38450.0 s npc04
+spawn 6 0000 0xB02 -1150.0 -4970.0 -39550.0 p uEm49
+spawn 6 0000 0xB03 6450.0 -5070.0 -49250.0 s x45
+spawn 6 0700 0x801 27600.0 50.0 -10200.0 s npc09
+spawn 6 0700 0x801 -19200.0 80.0 -6600.0 p uEm4a
+spawn 6 0700 0x801 1800.0 50.0 -13200.0 s x4c
+spawn 6 0700 0x801 1920.0 50.0 -13200.0 s npc04
+spawn 6 0700 0x801 1740.0 50.0 -13090.0 s sid
+spawn 6 0700 0x801 25200.0 50.0 1800.0 s x4d
+spawn 6 0700 0x11F 12350.0 2.0 32650.0 p uEm46
+spawn 6 0700 0xB00 50.0 -2370.0 -16950.0 p uEm48
+spawn 6 0700 0xB01 -50.0 -4170.0 -31750.0 s x97
+spawn 6 0700 0xB02 -150.0 -4970.0 -35050.0 p uEm47
+spawn 6 0700 0xB02 250.0 -5070.0 -40950.0 s x19
+spawn 6 0700 0x504 8747.1 0.0 -11406.8 p uEm4f
+spawn 6 0700 0x500 -20335.0 500.0 -22145.0 s x56g
+spawn 6 1900 0x801 -12000.0 50.0 -12000.0 s x10
+spawn 6 1900 0x801 -11880.0 50.0 -12000.0 s x1d
+spawn 6 1900 0x801 19800.0 70.0 -4800.0 s x11
+spawn 6 1900 0xB00 50.0 -2370.0 -22650.0 s x54
+spawn 6 1900 0xB01 -150.0 -3470.0 -28850.0 s x0e
+spawn 6 1900 0xB01 -50.0 -3770.0 -30250.0 s x45
+spawn 6 1900 0x504 7750.0 0.5 -11750.0 s freddie
+spawn 6 1900 0x500 -21867.2 500.0 -21991.6 s x93
+spawn 6 1900 0x500 -20213.2 500.0 -22689.4 s mark
+spawn 6 1900 0x500 -22591.9 500.0 -25494.1 s x56g
+spawn 7 0000 0x801 25200.0 50.0 -11400.0 s x13
+spawn 7 0000 0x801 25320.0 50.0 -11400.0 s x91g
+spawn 7 0000 0x801 25140.0 50.0 -11290.0 s x46g
+spawn 7 0000 0x801 -15600.0 80.0 -9000.0 p uEm44
+spawn 7 0000 0x11F 15650.0 2.0 31650.0 s x92
+spawn 7 0000 0x11F 14850.0 2.0 33650.0 s npc0c
+spawn 7 0000 0x11F 16050.0 2.0 34450.0 s x4c
+spawn 7 0000 0xB00 50.0 -2370.0 -20150.0 s npc0d
+spawn 7 0000 0xB01 -50.0 -2970.0 -26950.0 s npc06
+spawn 7 0000 0xB02 850.0 -4970.0 -38050.0 s x15
+spawn 7 0000 0xB03 4750.0 -5070.0 -44550.0 s x1b
+spawn 7 0000 0xB03 6550.0 -5070.0 -48950.0 s x4fg
+spawn 7 0000 0x504 8150.0 0.5 -11550.0 s npc07
+spawn 7 0000 0x504 7750.0 0.5 -10650.0 s sid
+spawn 7 0700 0x801 24000.0 80.0 -1200.0 s x54
+spawn 7 0700 0x801 -15600.0 80.0 -6000.0 s x59
+spawn 7 0700 0x801 -15480.0 80.0 -6000.0 s npc08
+spawn 7 0700 0x801 -15660.0 80.0 -5890.0 s x40g
+spawn 7 0700 0x801 33000.0 50.0 3600.0 s npc04
+spawn 7 0700 0xB00 50.0 -2370.0 -19150.0 s x4fg
+spawn 7 0700 0xB00 50.0 -1970.0 -13450.0 s mark
+spawn 7 0700 0xB00 150.0 -2370.0 -15850.0 s x17
+spawn 7 0700 0xB01 -150.0 -3870.0 -30350.0 s x95
+spawn 7 0700 0xB02 50.0 -4970.0 -34750.0 s x5a
+spawn 7 0700 0xB03 11250.0 -5170.0 -48850.0 s x10
+spawn 7 0700 0x500 -20540.0 500.0 -22572.4 s x97
+spawn 7 0700 0x500 -19285.0 500.0 -22145.0 s x98
+spawn 7 0700 0x500 -22795.0 500.0 -22761.3 s james
+spawn 7 1900 0x801 15000.0 50.0 -14400.0 s connie
+spawn 7 1900 0x801 4200.0 50.0 -14400.0 s npc0d
+spawn 7 1900 0xB00 -50.0 -1970.0 -13350.0 s x44g
+spawn 7 1900 0xB00 50.0 -2370.0 -21150.0 p uEm4a
+spawn 7 1900 0xB01 150.0 -4370.0 -32350.0 s npc01
+spawn 7 1900 0xB02 -1050.0 -5070.0 -38750.0 p uEm53
+spawn 7 1900 0xB03 9985.0 -5137.0 -50137.2 s npc08
+spawn 7 1900 0x504 8050.0 0.5 -11150.0 s barnaby
+spawn 8 0000 0x801 10200.0 80.0 -4200.0 s x95
+spawn 8 0000 0x801 10320.0 80.0 -4200.0 s x4e
+spawn 8 0000 0x801 18000.0 50.0 -9600.0 s x1d
+spawn 8 0000 0x11F 17150.0 2.0 35050.0 p uEm4b
+spawn 8 0000 0xB00 50.0 -2370.0 -23050.0 s barnaby
+spawn 8 0000 0xB01 -150.0 -4070.0 -31350.0 s x11
+spawn 8 0000 0xB01 50.0 -2870.0 -26450.0 s x0f
+spawn 8 0000 0x504 8600.0 0.0 -10836.2 s x56g
+spawn 8 0000 0x504 7750.0 0.5 -11450.0 s x57
+spawn 8 0000 0x500 -21867.2 500.0 -21991.6 s x46g
+spawn 8 0000 0x500 -22734.6 500.0 -22705.0 s npc01
+spawn 8 0000 0x500 -19928.0 720.0 -23087.3 s x4fg
+spawn 8 0700 0x801 13200.0 75.0 -6600.0 s x54
+spawn 8 0700 0x801 13320.0 75.0 -6600.0 s x90g
+spawn 8 0700 0x801 13140.0 75.0 -6490.0 s x5a
+spawn 8 0700 0x801 12600.0 80.0 1800.0 s npc07
+spawn 8 0700 0x11F 14050.0 2.0 33550.0 s connie
+spawn 8 0700 0x11F 14350.0 2.0 34450.0 s x4d
+spawn 8 0700 0x11F 13950.0 2.0 32650.0 s x50g
+spawn 8 0700 0xB02 -1150.0 -4970.0 -39550.0 s freddie
+spawn 8 0700 0xB03 13250.0 -5170.0 -47250.0 s mark
+spawn 8 0700 0x504 7750.0 0.5 -11150.0 s x19
+spawn 8 0700 0x500 -19910.0 720.0 -23152.3 s x4fg
+spawn 8 0700 0x500 -17608.9 500.0 -25127.0 s barnaby
+spawn 8 0700 0x500 -22795.0 500.0 -22705.0 s npc09
+spawn 8 1900 0x801 -1800.0 80.0 -11400.0 s x94
+spawn 8 1900 0x801 -11400.0 50.0 -13800.0 s npc02
+spawn 8 1900 0x801 -11280.0 50.0 -13800.0 s x90g
+spawn 8 1900 0x11F 15650.0 2.0 31650.0 s x15
+spawn 8 1900 0x11F 15150.0 2.0 33050.0 p uEm45
+spawn 8 1900 0x11F 17550.0 2.0 37350.0 s npc08
+spawn 8 1900 0xB00 -50.0 -2370.0 -23550.0 s x44g
+spawn 8 1900 0xB01 -50.0 -3270.0 -28150.0 s mark
+spawn 8 1900 0x504 8350.0 0.5 -11150.0 s npc07
+spawn 8 1900 0x500 -20335.0 500.0 -22100.0 s x1b
+spawn 8 1900 0x500 -22669.7 500.0 -25487.9 s x0e
+spawn 8 1900 0x500 -19949.7 720.0 -23010.5 s x4d
+spawn 5 0000 0xA00 -9428.4 41.2 13480.7 s jessie
+spawn 4 0000 0x120 14000.0 925.0 22900.0 z brad
+spawn 5 0700 0xA00 -9428.4 41.2 13480.7 s jessie
+spawn 4 0700 0x120 14000.0 925.0 22900.0 z brad
+spawn 5 1900 0xA00 -9428.4 41.2 13480.7 s jessie
+spawn 4 1900 0x120 14000.0 925.0 22900.0 z brad
+# v45o2 (owner: "I also want survivors spawning inside some of the shops"): one survivor inside a Willamette shop in every window of days 1-8,
+# 2.5-4.5 m in from its door (free floor from the shop's collision); people not scheduled anywhere else in that window.
+spawn 1 0000 0x801 -8108.0 82.0 -3714.0 s x16   # gas station
+spawn 1 0700 0x801 4363.0 82.0 -4397.0 s x1d   # grey-blue storefront
+spawn 1 1900 0x801 -3337.0 82.0 -7517.0 s x1d   # Beat Down
+spawn 2 0000 0x801 -2724.0 82.0 -1660.0 s x4d   # Taberna
+spawn 2 0700 0x801 -6397.0 82.0 1485.0 s x46g   # Red Dead Revolver
+spawn 2 1900 0x801 5257.0 82.0 -1770.0 s x4fg   # Jack's Market
+spawn 3 0000 0x801 5443.0 82.0 1723.0 s x4fg   # Street Fighter store
+spawn 3 0700 0x801 5403.0 82.0 2475.0 s x59   # Mega Man store
+spawn 3 1900 0x801 -8108.0 82.0 -3714.0 s x92   # gas station
+spawn 4 0000 0x801 4363.0 82.0 -4397.0 s x94   # grey-blue storefront
+spawn 4 0700 0x801 -3337.0 82.0 -7517.0 s x98   # Beat Down
+spawn 4 1900 0x801 -2724.0 82.0 -1660.0 s x18   # Taberna
+spawn 5 0000 0x801 -6397.0 82.0 1485.0 s x0e   # Red Dead Revolver
+spawn 5 0700 0x801 5257.0 82.0 -1770.0 s x17   # Jack's Market
+spawn 5 1900 0x801 5443.0 82.0 1723.0 s x16   # Street Fighter store
+spawn 6 0000 0x801 5403.0 82.0 2475.0 s x16   # Mega Man store
+spawn 6 0700 0x801 -8108.0 82.0 -3714.0 s x17   # gas station
+spawn 6 1900 0x801 4363.0 82.0 -4397.0 s x44g   # grey-blue storefront
+spawn 7 0000 0x801 -3337.0 82.0 -7517.0 s x44g   # Beat Down
+spawn 7 0700 0x801 -2724.0 82.0 -1660.0 s x4e   # Taberna
+spawn 7 1900 0x801 -6397.0 82.0 1485.0 s x1fg   # Red Dead Revolver
+spawn 8 0000 0x801 5257.0 82.0 -1770.0 s x5a   # Jack's Market
+spawn 8 0700 0x801 5443.0 82.0 1723.0 s x57   # Street Fighter store
+spawn 8 1900 0x801 5403.0 82.0 2475.0 s x91g   # Mega Man store
+# v48m: one survivor a window inside the CW factory (owner: "some survivors/zombies spawning there too"), on its 3 floors in turn
+spawn 1 0000 0x801 -25700.0 84.0 -5450.0 s x0f
+spawn 1 0700 0x801 -25700.0 682.0 -3650.0 s x12
+spawn 1 1900 0x801 -24500.0 1282.0 -4850.0 s x15
+spawn 2 0000 0x801 -22700.0 84.0 -4250.0 s x46g
+spawn 2 0700 0x801 -22700.0 682.0 -3350.0 s x4e
+spawn 2 1900 0x801 -26300.0 1282.0 -3650.0 s x52g
+spawn 3 0000 0x801 -24500.0 84.0 -4850.0 s npc00
+spawn 3 0700 0x801 -25100.0 682.0 -3350.0 s npc03
+spawn 3 1900 0x801 -22700.0 1282.0 -5450.0 s npc06
+spawn 4 0000 0x801 -26900.0 84.0 -3650.0 s x15
+spawn 4 0700 0x801 -26900.0 682.0 -4250.0 s x18
+spawn 4 1900 0x801 -25100.0 1282.0 -3050.0 s x1b
+spawn 5 0000 0x801 -23300.0 84.0 -4250.0 s x52g
+spawn 5 0700 0x801 -23900.0 682.0 -4850.0 s x57
+spawn 5 1900 0x801 -26300.0 1282.0 -3050.0 s x90g
+spawn 6 0000 0x801 -25100.0 84.0 -4850.0 s npc06
+spawn 6 0700 0x801 -26300.0 682.0 -3050.0 s npc09
+spawn 6 1900 0x801 -22700.0 1282.0 -3050.0 s npc0d
+spawn 7 0000 0x801 -22100.0 84.0 -3050.0 s x1b
+spawn 7 0700 0x801 -22700.0 682.0 -5450.0 s x20g
+spawn 7 1900 0x801 -25100.0 1282.0 -5450.0 s x44g
+spawn 8 0000 0x801 -23900.0 84.0 -4850.0 s x90g
+spawn 8 0700 0x801 -25100.0 682.0 -5450.0 s x93
+spawn 8 1900 0x801 -26900.0 1282.0 -4850.0 s x97
+# v48p (owner, v48o: "In the new buildings we've added, I want survivor spawns to be added there sporadically ... they all should house survivors at some point between day 0-8"): 63 more, appended (the entries above keep their numbers), seed 48016: each window 1-3 people in 1-2 of the eight new insides (the CW factory, office, bar, hardware store, diner, flat, corner shop, bank), never more than 8 in the town in one window
+spawn 1 0000 0x801 -17111.0 80.0 -10170.0 s x91g
+spawn 1 0000 0x801 -16991.0 80.0 -10170.0 s x40g
+spawn 1 0000 0x801 4840.0 80.0 -9760.0 s x0e
+spawn 1 0700 0x801 -17982.0 80.0 -3660.0 s x20g
+spawn 1 0700 0x801 -17862.0 80.0 -3660.0 s x4c
+spawn 1 0700 0x801 -18011.0 80.0 -11520.0 s x16
+spawn 1 1900 0x801 -31910.0 80.0 1850.0 s x1fg
+spawn 1 1900 0x801 -31790.0 80.0 1850.0 s x19
+spawn 1 1900 0x801 -17082.0 80.0 -3660.0 s x4c
+spawn 2 0000 0x801 28192.0 80.0 2742.0 s npc08
+spawn 2 0000 0x801 28312.0 80.0 2742.0 s npc05
+spawn 2 0700 0x801 29990.0 80.0 -4890.0 s x10
+spawn 2 0700 0x801 30110.0 80.0 -4890.0 s x14
+spawn 2 0700 0x801 28192.0 80.0 3642.0 s npc02
+spawn 2 1900 0x801 8390.0 80.0 4120.0 s x56g
+spawn 2 1900 0x801 8510.0 80.0 4120.0 s npc00
+spawn 2 1900 0x801 29990.0 80.0 -5340.0 s x17
+spawn 3 0000 0x801 -26500.0 682.0 -5050.0 s npc03
+spawn 3 0000 0x801 -26380.0 682.0 -5050.0 s x91g
+spawn 3 0000 0x801 9290.0 80.0 2770.0 s x13
+spawn 3 0700 0x801 5290.0 80.0 -11110.0 s x19
+spawn 3 1900 0x801 -15761.0 80.0 -11070.0 s npc09
+spawn 3 1900 0x801 -15641.0 80.0 -11070.0 s x4c
+spawn 3 1900 0x801 4840.0 80.0 -11110.0 s x4fg
+spawn 4 0000 0x801 -15732.0 80.0 -3660.0 s x45
+spawn 4 0000 0x801 -15612.0 80.0 -3660.0 s npc03
+spawn 4 0000 0x801 -16211.0 80.0 -9720.0 s x98
+spawn 4 0700 0x801 -31460.0 80.0 2750.0 s npc07
+spawn 4 0700 0x801 -31340.0 80.0 2750.0 s npc08
+spawn 4 0700 0x801 -15732.0 80.0 -4110.0 s x1fg
+spawn 4 1900 0x801 28192.0 80.0 1842.0 s x0e
+spawn 4 1900 0x801 28312.0 80.0 1842.0 s x46g
+spawn 5 0000 0x801 29990.0 80.0 -5340.0 s x17
+spawn 5 0000 0x801 30110.0 80.0 -5340.0 s npc0c
+spawn 5 0000 0x801 28192.0 80.0 3642.0 s npc07
+spawn 5 0700 0x801 9290.0 80.0 1870.0 s x56g
+spawn 5 0700 0x801 9410.0 80.0 1870.0 s npc03
+spawn 5 0700 0x801 29990.0 80.0 -4890.0 s x0f
+spawn 5 1900 0x801 -25300.0 682.0 -5050.0 s npc0c
+spawn 5 1900 0x801 -25180.0 682.0 -5050.0 s npc05
+spawn 5 1900 0x801 8840.0 80.0 1420.0 s x1b
+spawn 6 0000 0x801 4390.0 80.0 -10660.0 s x4e
+spawn 6 0000 0x801 4510.0 80.0 -10660.0 s x0f
+spawn 6 0000 0x801 -26500.0 682.0 -4650.0 s npc08
+spawn 6 0700 0x801 -18461.0 80.0 -9720.0 s x91g
+spawn 6 1900 0x801 -17982.0 80.0 -4110.0 s npc08
+spawn 6 1900 0x801 -17862.0 80.0 -4110.0 s x4e
+spawn 6 1900 0x801 -18011.0 80.0 -10170.0 s npc0c
+spawn 7 0000 0x801 -31460.0 80.0 1400.0 s x98
+spawn 7 0000 0x801 -31340.0 80.0 1400.0 s x0e
+spawn 7 0000 0x801 -17982.0 80.0 -3660.0 s x1d
+spawn 7 0700 0x801 28192.0 80.0 3642.0 s x19
+spawn 7 1900 0x801 29990.0 80.0 -5340.0 s x45
+spawn 7 1900 0x801 30110.0 80.0 -5340.0 s x0f
+spawn 7 1900 0x801 28192.0 80.0 3642.0 s x46g
+spawn 8 0000 0x801 8390.0 80.0 3670.0 s x54
+spawn 8 0000 0x801 8510.0 80.0 3670.0 s npc02
+spawn 8 0000 0x801 28190.0 80.0 -4440.0 s x10
+spawn 8 0700 0x801 -23700.0 84.0 -6200.0 s x44g
+spawn 8 0700 0x801 -23580.0 84.0 -6200.0 s npc08
+spawn 8 1900 0x801 4390.0 80.0 -10210.0 s x12
+spawn 8 1900 0x801 4510.0 80.0 -10210.0 s x59
+spawn 8 1900 0x801 -26900.0 1282.0 -3450.0 s x52g

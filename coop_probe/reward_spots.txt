@@ -1,0 +1,7 @@
+# Reward spots (co-op mod v41n). One per line: area x y z item [h height] [rot yaw pitch]. Items: 225 P90, 186 AMR, 157 Rocket Launcher,
+# 250 Beam Gun, 271 Infinity Book. In the game (test keys): = adds the next one, Shift+= removes, . , ; ' Ctrl+; raise / turn.
+120 14441.632 925.001 22444.855 225
+120 14331.254 925.001 22283.012 186
+120 14556.862 925.001 22462.895 157
+120 14679.024 925.001 22470.254 250
+120 14331.254 925.001 22146.018 271

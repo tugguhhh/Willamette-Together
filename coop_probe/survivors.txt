@@ -1,0 +1,17 @@
+# Extra survivors (co-op mod). Menu "Extra survivors" On makes them appear; End (with testkeys.txt) makes the next one next to you.
+# code  when  area  x y z  [hp N] [weapon ITEM] [model LOOK] [drop ITEM ITEM ...] [name WORDS]
+#   code = the survivor class they act as: 00 03 04 05 07 0b 0d men, 01 02 06 08 09 women: give each one its own, 96 Mark Quemada (story class, not used)
+#   model = the look they wear: npc9a Sid, npc99 James, npc9cg Freddie, npc84 Barnaby, evh000 Connie, evh004 Ed DeLuca, npc81 Jessie (Zombie Brad is a zombie: Shift+End / area_schedule.txt, not a line here)
+#   when = H:MM survived in Infinity mode (0:30 = half an hour in), or "now"
+#   area / x y z: press F1 where you want them (log line "mark: area .. at x y z")
+#   drop = extra items left where they die, on top of their box (none by default)
+#   items (ids): 4 Baseball Bat, 52 Katana, 53 Chainsaw, 60 Shotgun, 75 Handgun, 79 Lead Pipe, 82 Submachine Gun, 135 Sniper Rifle,
+#                43 Well Done Steak, 140 Wine, 218 Orange Juice, 265 Heavy Machine Gun, 134 Machinegun, 186 Antimaterial Rifle, 29 Grenade
+03 0:00 0x0 0 0 0 hp 600 weapon 60 model npc9a name Sid Carmack
+4d 0:00 0x0 0 0 0 hp 500 weapon 4 model npc96 name Mark Quemada
+05 0:00 0x0 0 0 0 hp 500 weapon 52 model npc9cg name Freddie May
+50 0:00 0x0 0 0 0 hp 500 weapon 75 model npc99 name James Ramsey
+44 0:00 0x0 0 0 0 hp 800 weapon 60 model npc84 name Russell Barnaby
+08 0:00 0x0 0 0 0 hp 400 weapon 4 model evh000 name Connie
+00 0:00 0xB03 6324.065 -5200.202 -49200.266 hp 600 weapon 134 model evh004 name Ed DeLuca
+01 0:00 0x0 0 0 0 hp 400 weapon 75 model npc81 drop 220 name Jessie McCarney

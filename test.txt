@@ -1,0 +1,18 @@
+TEST v48v  (both players on v48v - the first log line says v48v-test)
+
+1. WILLAMETTE TWICE. P1 travels to Willamette and within 15 seconds travels to Willamette again.
+   Pass: normal lighting, fires burning, items and microwave in the office. Then once more after a minute,
+   and once with P2 already in town.
+
+2. QUEEN. P2 goes to Willamette first, P1 second. P1 kills a queen zombie. Pass: both see the same bee in
+   the same place. P1 grabs it: it's gone for P2 too. Repeat with P2 killing it and P2 grabbing it.
+   Watch for crashes here: this one is new code.
+
+3. CAR. P1 goes to Willamette alone, drives a car a good way off and stays in it. P2 travels in.
+   Pass: P2 sees P1's car moving with P1 in it. Then the same, but P1 parks and gets out before P2 comes.
+   Pass: about 6 seconds after arriving, P2 has the car where P1 left it.
+
+4. FACTORY ROOF STAIRS. Walk up and down both edges of the top steps. Pass: at worst a quick nudge sideways.
+
+5. QUICK RECHECK: new game after quitting in the helicopter (start in the Security Room), and
+   Paradise Plaza joins.

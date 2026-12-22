@@ -1,0 +1,9 @@
+# Extra survivors placed by Infinity mode's own schedule (first test: all on day 1 at 00:00, so they are there from the start).
+# class day time area  x y z  [yaw] [held item]   (class = survivors.txt code; survivors.txt gives the look and name)
+03 1 0000 100  11114.0 0.3 27380.0  0 79    # Sid Carmack    - Entrance Plaza
+07 1 0000 100  10874.0 0.3 27480.0  0 75    # James Ramsey   - Entrance Plaza
+0d 1 0000 100  10994.0 0.3 27200.0  0 60    # Russell Barnaby - Entrance Plaza
+04 1 0000 a00  -9428.4 41.2 13480.7 0 4     # Mark Quemada   - Food Court
+05 1 0000 a00  -9300.0 41.2 13480.7 0 52    # Freddie May    - Food Court
+00 1 0000 600  -5737.6 -800.0 -6763.3 0 75  # Ed DeLuca      - Maintenance Tunnel
+08 1 0000 600  -5637.6 -800.0 -6763.3 0 4   # Connie         - Maintenance Tunnel

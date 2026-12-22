@@ -1,0 +1,36 @@
+# Travel spots (co-op mod). One per line:
+# area x y z radius targetArea tx ty tz name
+# Stand at a spot, press F1 (writes "mark: area ... at x y z" in the log), and add a line. tx ty tz 0 0 0 = where the area puts you.
+0x700 8703.2 0.0 -9835.0 150 0x504 8765.8 0.0 -10070.4 Enter the cultist hideout
+0x700 -155.7 0.3 -2905.0 150 0xB00 0 0 0 Enter the clocktower tunnels
+0xB00 -418.4 -1192.7 -5455.5 150 0x700 -155.7 0.3 -2905.0 Leave the tunnels
+0x504 8765.8 0.0 -10070.4 150 0x700 8703.2 0.0 -9835.0 Leave the hideout
+# "!" before the name = walk-in (no E). Same area as target = a gate you step through both ways (radius = half its width).
+0xB00 -59.3 -2100.0 -8236.4 400 0xB00 -59.3 -2100.0 -8360.0 !Tunnel gate
+# Tunnel part 2 gate (the game's own load zone to part 3 is past it)
+0xB01 -50.0 -2500.0 -24316.7 450 0xB01 -50.0 -2500.0 -24440.7 !Tunnel 2 gate
+# Tunnel part 3 gates: middle (north side), west, east
+0xB02 -74.9 -5100.0 -38075.8 400 0xB02 -74.9 -5100.0 -38199.8 !Tunnel 3 gate north
+0xB02 -774.3 -5100.0 -40262.6 400 0xB02 -650.3 -5100.0 -40262.6 !Tunnel 3 gate west
+0xB02 675.7 -5100.0 -40214.3 400 0xB02 551.7 -5100.0 -40214.3 !Tunnel 3 gate east
+# Tunnel part 3 -> Brock fight (where P1 pressed F1), you come out where the game's own door puts you
+0xB02 -75.9 -5200.0 -42015.5 150 0xB03 3970.3 -5200.0 -44430.3 #996 To the Brock fight
+# Brock fight: back to tunnel part 3 from where you arrive, and the one-way wall on the way in made two-way
+0xB03 3970.3 -5200.0 -44430.3 150 0xB02 -75.9 -5200.0 -41820.0 Back to tunnel part 3
+0xB03 6574.2 -5208.8 -46424.0 400 0xB03 6488.6 -5208.8 -46334.7 !Brock area wall
+# door <area> <target>: open the game's own locked door from area to target (* = any area)
+door * 0x500
+# hide <area|*> x y z [radius]: switch off the game's spot there (save spots)
+hide 0xB00 -331.6 -1657.6 -6198.4 250
+hide 0xB02 232.7 -4850.0 -35872.1 200
+# v31j: Entrance Plaza front doors <-> the parking lot. The parking lot is the Helipad area (0x11F, s135): it has the ground out front.
+# Press E at the doors: loading screen, you come out on the parking lot. E at the doors outside brings you back in.
+0x100 11000.0 0.3 28440.0 700 0x11F 11000.0 5.0 30600.0 #890 Parking Lot
+0x11F 11000.0 2.0 30100.0 400 0x100 11000.0 0.3 27650.0 Entrance Plaza
+
+# v31m: Willamette = the helicopter sequence street (s801, Jack's Market / Tornado gas station); v34b: its own area 0x801 (street coordinates)
+# v45s (owner): bigger warp spots (250 -> 450) and two more on the lot (his F1 marks), all to the same Willamette arrival
+0x11F 11014.0 2.0 38600.0 450 0x801 7803.1 70.0 925.9 !Willamette
+0x11F 4362.4 2.0 38718.0 450 0x801 7803.1 70.0 925.9 !Willamette west
+0x11F 17102.0 2.0 38717.6 450 0x801 7803.1 70.0 925.9 !Willamette east
+0x801 7179.7 50.0 4521.7 250 0x11F 11014.0 5.0 37800.0 !Parking Lot
