@@ -1,18 +1,18 @@
-TEST v48v  (both players on v48v - the first log line says v48v-test)
+TEST v48w  (both players need v48w)
 
-1. WILLAMETTE TWICE. P1 travels to Willamette and within 15 seconds travels to Willamette again.
-   Pass: normal lighting, fires burning, items and microwave in the office. Then once more after a minute,
-   and once with P2 already in town.
-
-2. QUEEN. P2 goes to Willamette first, P1 second. P1 kills a queen zombie. Pass: both see the same bee in
-   the same place. P1 grabs it: it's gone for P2 too. Repeat with P2 killing it and P2 grabbing it.
-   Watch for crashes here: this one is new code.
-
-3. CAR. P1 goes to Willamette alone, drives a car a good way off and stays in it. P2 travels in.
-   Pass: P2 sees P1's car moving with P1 in it. Then the same, but P1 parks and gets out before P2 comes.
-   Pass: about 6 seconds after arriving, P2 has the car where P1 left it.
-
-4. FACTORY ROOF STAIRS. Walk up and down both edges of the top steps. Pass: at worst a quick nudge sideways.
-
-5. QUICK RECHECK: new game after quitting in the helicopter (start in the Security Room), and
-   Paradise Plaza joins.
+1. Auto-update (the laptop, still on v48v): push with "Push update.bat", start coop_start.exe on the laptop.
+   - It asks about v48w. Press No: the game starts on the old version. Close it.
+   - Start again: it asks again. Press Yes: progress window, then the game starts.
+   - Close and start a third time: no question.
+   - Both games connect (they only do on the same version).
+2. Delete menu: "Partner location" and "Clock on screen" are On for both players without touching anything.
+   Turn the clock Off on one PC, restart: it stays Off there.
+3. The crash: both in Willamette, 5+ minutes, some distance apart. P1 opens the pause menu for 15 seconds, then closes it.
+   Do it 3 times. Then P2 pauses the same way. Nobody crashes, survivors and soldiers still have their guns.
+4. Quick look that the cleanup broke nothing: Delete menu (all rows), a survivor, a psychopath, a car, the helicopter,
+   shooting, picking up items, travel between two areas, the achievements page.
+5. Still to confirm from v48u / v48v:
+   - Same area: P1 in Willamette, travels to Willamette again: lighting, fires and office food are right.
+   - Queens: P2 sees P1's queen and the other way round.
+   - Cars: both see the same cars, none invisible.
+   - The stairs spot from your F1 note: you can walk out.
