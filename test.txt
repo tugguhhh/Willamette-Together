@@ -1,11 +1,9 @@
-TEST v48x  (both players need v48x - push it, then start coop_start.exe on the laptop)
+TEST v48y  (both players need v48y - push it, then start coop_start.exe on the laptop)
 
-1. Queen. Both in Willamette, close together. P1 kills a queen zombie: P2 sees the queen fly out at the same spot.
-   P1 grabs or kills the queen: it's gone for P2 too. Then swap: P2 kills one, P1 watches.
-2. Held items. Stand together near zombies holding meat / arms. Compare 5 of them on both screens.
-   A difference of up to 4 seconds right after walking up to them is expected.
-3. The freeze. P2 stays in Willamette. P1 travels to Clock tunnel 3 and back to Willamette. Do it 5 times.
-4. Travel > Parking Lot (after Helipad in the list): you stand in front of the mall doors.
-   Also from the Helipad to the Parking Lot and back.
-5. Willamette may show more clutter / items than before. Watch for longer loading or stutter.
-6. Still open from v48w: pause menu in Willamette 3 times each, 15 seconds. Nobody crashes.
+1. Larvae. Stand together. P1 uses a queen on a group: P2 sees the zombies convulse and the larvae come out. Then P2 uses one.
+2. Held items. Stand together near zombies eating meat / arms. Wait 3 seconds, then compare 5 of them on both screens.
+   Walk so that P2 is the closer one, wait 5 seconds, compare again.
+   Look for: meat lying in piles on the ground, or arms popping in and out. Neither should happen.
+3. Pause. P1 pauses for 15 seconds next to P2: the name stays, "(paused)" is under it, gone a second after unpausing. Then P2.
+   Once with a player on low health (blocks shown): "(paused)" sits under the blocks.
+4. Quick check that hits still look right: kill a few zombies with a gun, a car and the helicopter.
