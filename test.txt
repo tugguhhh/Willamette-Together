@@ -1,12 +1,8 @@
-TEST v48z  (both players need v48z - push it, then start coop_start.exe on the laptop)
+TEST v49a  (both players need v49a - push it, then start coop_start.exe on the laptop)
 
-1. Rockets (Willamette). Stand under a street sign, then under a light pole. Fire level at zombies: it flies on.
-   Fire down at the ground, at a wall and at a car: it goes off there.
-2. Far zombies (Willamette). P1 stands still. P2 runs a long way through the streets, 2 minutes. P2 watches
-   zombies ahead and to the sides: no zombie should flick back and forth. Then P1 runs, P2 stands.
-3. Halls (Leisure Park). P1 kills all three alone while P2 is in another area. P2 walks in: no name tag, no rifle in the middle.
-4. Busy moment. Both shoot into the same crowd with machine guns / a car for 1 minute.
-5. Items. Break glass, take and drop 10 items, leave both ways, come back: the same on both screens.
-6. Trees. Willamette has its 3D trees again on P1.
-7. Still open from v48y: larvae for P2; 5 zombies' held items compared; (paused) under the name.
-8. One long run, 45 minutes or more, with travel, deaths and joining again.
+1. Larvae. Stand together, P1 throws a queen into a group. Compare 3 larvae: same places on both screens, crawling the same way.
+   P2 steps on one or shoots it: gone for both. Then P2 throws a queen, compare again.
+2. Thrown queen. P1 throws a queen on empty ground: P2 sees it fall and lie there, and no other queen flying about. Then swap.
+3. Pop-in. P2 stands still in Willamette. P1 runs 100 m away, turns round and runs back. P2 watches all round: no zombies appear
+   close by. Then swap. Check too that the streets are still full for both.
+4. "(paused)" sits centred under the name, seen from both games. Then look at the chat and the big messages: centred, nothing cut off.
