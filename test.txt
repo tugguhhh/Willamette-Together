@@ -1,18 +1,20 @@
-TEST 1.0rc47 (v49r)  -  both players need this version
+TEST 1.0rc48 (v49s)  -  both players need this version
 
-1. BENCHES AND PLANTS (Entrance Plaza)
-   Come in from another area, as usual. Each of you rockets the benches and plants, one after the other, then both at once.
-   Wait 5 seconds. Same ones broken, same ones standing, in the same places on both screens.
-   Leave the plaza together, come back: still the same for both.
+1. P2 IN THE ENTRANCE PLAZA (the crash)
+   P1 goes to the Entrance Plaza first, P2 follows with "go to partner".
+   P2 runs up and down the stairs to the upper floor 5 times, goes all round both floors, then the same with rockets going off.
+   Repeat the whole thing 3 times (P2 leaves, follows again). No crash, no missing floor, no invisible walls.
 
-2. CONTROLLER
+2. BENCHES AND PLANTS
+   P1 rockets a group of benches while P2 watches, then the other way round. They should fly smoothly on the watching screen,
+   starting with the explosion, and end in the same places.
+
+3. CONTROLLER
    In a run, away from anything important: P1 plugs in the controller, plays a minute, unplugs it, plugs it in again.
-   The game must not freeze and the sound must go on. Do it once on the title screen too.
-   If there is no sound afterwards, tell me. If it freezes, leave it frozen for 15 seconds before you close it, so the log gets it.
+   Once on the title screen too. No freeze, and the sound goes on.
+   If it freezes, leave it frozen for 15 seconds before you close it, so the log gets it.
 
-3. THE REST, IN PASSING
-   Other areas: things knocked about or broken look the same for both (bins, signs, shelves).
-   Leisure Park to the tunnels in two cars: each car once.
-   Zombies: still none that only one of you sees.
+4. SOUND
+   Many rockets for a minute: the sound must not cut out or stutter.
 
 Afterwards send P2's log as usual.
