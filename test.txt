@@ -1,32 +1,18 @@
-TEST 1.0rc46 (v49q)  -  both players need this version
+TEST 1.0rc47 (v49r)  -  both players need this version
 
-1. INVISIBLE ZOMBIES (the one that matters)
-   Willamette, Brock: kill a few hundred with rockets, then both stand still among the bodies for two minutes.
-   Every zombie P1 sees, P2 has to see. Compare now and then, and look at each other's screen if you can.
-   Then the same in Paradise Plaza and the maintenance tunnels.
-   Normal: once the ground is full of bodies, bodies out of sight disappear on one screen.
-   If you still find one: stop there for ten seconds and write down the time and the area. The log now says why.
+1. BENCHES AND PLANTS (Entrance Plaza)
+   Come in from another area, as usual. Each of you rockets the benches and plants, one after the other, then both at once.
+   Wait 5 seconds. Same ones broken, same ones standing, in the same places on both screens.
+   Leave the plaza together, come back: still the same for both.
 
-2. BENCHES AND PLANTS
-   Entrance Plaza: each of you rockets a row of benches. Wait 10 seconds. Same layout on both screens.
-   The other player's blast should move them without a long wait.
+2. CONTROLLER
+   In a run, away from anything important: P1 plugs in the controller, plays a minute, unplugs it, plugs it in again.
+   The game must not freeze and the sound must go on. Do it once on the title screen too.
+   If there is no sound afterwards, tell me. If it freezes, leave it frozen for 15 seconds before you close it, so the log gets it.
 
-3. CARS
-   Willamette: P1 goes in and drives off in the jeep at once, P2 follows. One jeep for both.
-   Leisure Park to the tunnels in two cars, then get out and look: each car once, in the same place.
-   Shoot up a parked car until it smokes. It is damaged for both.
-
-4. JEEP GUN WITH THE ROCKET LAUNCHER IN HAND
-   Get on the gun with the Rocket Launcher equipped and fire. No rocket.
-   Shoot a zombie pushing a shopping cart: one cart left over for both.
-
-5. HALLS
-   Kill all three and open the boxes. Three pizzas in all.
-
-6. STEAM
-   Hold a cooked steak for 10 seconds, the other one watches.
-
-7. A QUICK LOOK AT WHAT WAS FIXED LAST TIME
-   Yuu, Ed with his gun, hunks of meat, rockets into the big crowd, zombies on the Willamette road.
+3. THE REST, IN PASSING
+   Other areas: things knocked about or broken look the same for both (bins, signs, shelves).
+   Leisure Park to the tunnels in two cars: each car once.
+   Zombies: still none that only one of you sees.
 
 Afterwards send P2's log as usual.
