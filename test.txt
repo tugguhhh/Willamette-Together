@@ -1,28 +1,30 @@
-TEST v49m (1.0rc42)  -  both players need this version
+TEST 1.0rc44 (v49o)  -  both players need this version
 
-1. STANDARD MENU
-   Host a Standard game, press Delete. The menu should be short: Partner revive, Partner name tag, Partner location,
-   Clock on screen, Settings hint, Achievements, Kick (host only). No Travel, no "Locked" rows.
-   Character select shows up only if you have Seven Days Together. The difficulty is next to "Standard" at the top.
-   In SOLO the three partner rows are gone too. Sandbox still has everything.
+This is the RELEASE build. No new content since v49m. It adds crash protection and fixes hidden timing bugs, so the test is a normal
+session. Anything that feels different from v49m is what I need to hear about.
 
-2. JEEP GUN
-   P1 drives, P2 on the gun. Watch from BOTH screens while P2 turns slowly all the way round, and while P1 drives
-   over bumps and through turns. Try mouse and controller. Shots should still land on the crosshair.
+1. STARTING UP
+   Start the game on both PCs. It should reach the title screen as fast as before.
+   Both PCs have to show version 1.0rc44. If one still shows v49-something you can't join each other.
 
-3. JEEP SPAWNS (Standard and Sandbox, not Vanilla)
-   Leisure Park: at the bottom of the Food Court stairs, a few metres to the side.
-   Willamette: on the street right where you arrive (about 10 m from the arrival spot).
-   Both players should see it in the same place. Drive it, have P2 get on the gun, leave the area and come back.
-   In Leisure Park, check that the convicts' own jeep still works normally when they show up.
+2. A LONG NORMAL SESSION, 45 minutes or more, Sandbox or Standard
+   Zombies in crowds, a survivor, a psychopath, a car, the jeep gun, the helicopter, Willamette.
+   Go through plenty of loading screens, together and apart.
+   Watch for: anything freezing in place, vanishing, or a short stutter that wasn't there before.
+   Also check that you hear each other's footsteps, voices and weapons, and that you see the item in your
+   partner's hand and in the hands of zombies that carry one.
 
-4. QUICK LOOK AFTER THE CLEANUP
-   Play a normal session: zombies, a survivor, a psychopath, chat, Sandbox F5 / F6, noclip, Willamette helicopter.
-   Everything should act as before. F1, Ctrl+=, \ and the other test keys do nothing now.
-   Reward guns should only be there if you have earned them (before, all of them showed up for the first
-   10 minutes after Windows was started).
+3. LEAVING AND COMING BACK
+   P2 closes the game completely in the middle of a run, starts it again and rejoins. Do it twice.
+   Then P1 goes to the title screen while P2 is playing.
 
-5. STARTING THE GAME TWICE
-   With the game open, start coop_start again. It should say it is already running (it used to open a second game).
+4. SOLO AND VANILLA
+   Five minutes of each.
+
+5. QUITTING
+   Quit from the title screen on both PCs. The game should close without an error window.
+
+If something new goes wrong: make an empty file named shield.txt in the coop_probe folder on that PC and start again.
+That turns off the crash protection only. Tell me if the problem went away.
 
 Afterwards send P2's log as usual.
