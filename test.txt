@@ -1,27 +1,28 @@
-TEST v49l  (both players need v49l; it has v49k's fixes too)
+TEST v49m (1.0rc42)  -  both players need this version
 
-1. JEEP GUN (Sandbox, spawn a Jeep) - P1 drives, P2 gets in after him.
-   - P2 must SIT at the gun with both hands on its grips.
-   - Turn all the way round, aim up and down: the gun and its seat must
-     turn with him, and the shots must come out of its barrel.
-   - Look at it on both screens, standing still and driving.
-   - Swap: P2 drives, P1 on the gun. Get out: camera normal again.
+1. STANDARD MENU
+   Host a Standard game, press Delete. The menu should be short: Partner revive, Partner name tag, Partner location,
+   Clock on screen, Settings hint, Achievements, Kick (host only). No Travel, no "Locked" rows.
+   Character select shows up only if you have Seven Days Together. The difficulty is next to "Standard" at the top.
+   In SOLO the three partner rows are gone too. Sandbox still has everything.
 
-2. VANILLA (new gamemode: HOST A GAME or SOLO, Gamemode < Vanilla >)
-   - Difficulty and time rows must be gone, and P2's lobby must say Vanilla.
-   - In the game, none of this may be there: reward guns in the Security
-     Room, Servbot masks, extra food, extra survivors / psychopaths,
-     soldier or cultist patrols, running zombies, rain or snow, the way
-     out to the parking lot at the Entrance Plaza doors, the hideout and
-     tunnel doors in Leisure Park.
-   - Delete menu: only revive, name tag, partner location, clock and hint
-     (and Remove player for the host). No character select, no cheats.
-   - Must still work: zombies, survivors, psychopaths, doors, items and
-     cars in sync, revive, chat, riding together.
-   - Then go back to the title and start a Standard game: everything of
-     ours must be back.
+2. JEEP GUN
+   P1 drives, P2 on the gun. Watch from BOTH screens while P2 turns slowly all the way round, and while P1 drives
+   over bumps and through turns. Try mouse and controller. Shots should still land on the crosshair.
 
-3. MAIN MENU - "SOLO": "Play on your own, no partner required". Start a
-   Standard run alone.
+3. JEEP SPAWNS (Standard and Sandbox, not Vanilla)
+   Leisure Park: at the bottom of the Food Court stairs, a few metres to the side.
+   Willamette: on the street right where you arrive (about 10 m from the arrival spot).
+   Both players should see it in the same place. Drive it, have P2 get on the gun, leave the area and come back.
+   In Leisure Park, check that the convicts' own jeep still works normally when they show up.
 
-Send both pos.log files.
+4. QUICK LOOK AFTER THE CLEANUP
+   Play a normal session: zombies, a survivor, a psychopath, chat, Sandbox F5 / F6, noclip, Willamette helicopter.
+   Everything should act as before. F1, Ctrl+=, \ and the other test keys do nothing now.
+   Reward guns should only be there if you have earned them (before, all of them showed up for the first
+   10 minutes after Windows was started).
+
+5. STARTING THE GAME TWICE
+   With the game open, start coop_start again. It should say it is already running (it used to open a second game).
+
+Afterwards send P2's log as usual.
