@@ -1,44 +1,32 @@
-TEST 1.0rc45 (v49p)  -  both players need this version
+TEST 1.0rc46 (v49q)  -  both players need this version
 
-Most important first. If you only have half an hour, do 1 to 5.
+1. INVISIBLE ZOMBIES (the one that matters)
+   Willamette, Brock: kill a few hundred with rockets, then both stand still among the bodies for two minutes.
+   Every zombie P1 sees, P2 has to see. Compare now and then, and look at each other's screen if you can.
+   Then the same in Paradise Plaza and the maintenance tunnels.
+   Normal: once the ground is full of bodies, bodies out of sight disappear on one screen.
+   If you still find one: stop there for ten seconds and write down the time and the area. The log now says why.
 
-1. ROCKETS (the crash, benches, sound)
-   Willamette, Brock fight: P1 fires rockets into the biggest crowd, ten or more. No crash on either PC.
-   Entrance Plaza: shoot the benches. They should fly right at the blast and lie in the same places on both screens.
-   Tunnels, truck Carlito: rocket him with P2 close by. P2 keeps sound. If P2's sound does go out, wait 3 seconds:
-   it should come back by itself without pausing. Tell me the time if it happens.
-   His snack lies on the ground for both.
+2. BENCHES AND PLANTS
+   Entrance Plaza: each of you rockets a row of benches. Wait 10 seconds. Same layout on both screens.
+   The other player's blast should move them without a long wait.
 
-2. ZOMBIE DROPS
-   Helipad and Paradise Plaza: kill zombies that hold meat, together and alone while the other one is elsewhere in the same area.
-   After about 3 seconds both should see the same pieces on the ground. Pick one up: gone for both.
-   Watch for: meat that comes back after you took it, or a zombie one of you can't see.
+3. CARS
+   Willamette: P1 goes in and drives off in the jeep at once, P2 follows. One jeep for both.
+   Leisure Park to the tunnels in two cars, then get out and look: each car once, in the same place.
+   Shoot up a parked car until it smokes. It is damaged for both.
 
-3. PEOPLE IN WILLAMETTE
-   Warehouse: both see Yuu. Kill him, then P1 teleports out and P2 stays: he must not come back.
-   Brock: both see Ed with his machine gun. Look at the other added survivors too.
+4. JEEP GUN WITH THE ROCKET LAUNCHER IN HAND
+   Get on the gun with the Rocket Launcher equipped and fire. No rocket.
+   Shoot a zombie pushing a shopping cart: one cart left over for both.
 
-4. CARS THROUGH A LOADING ZONE
-   Leisure Park to the tunnels, one car each. Within about 2 seconds you should see your partner's car around him in the new
-   area, and the one he left in should not stay behind at the zone. Drive back too.
+5. HALLS
+   Kill all three and open the boxes. Three pizzas in all.
 
-5. HELD ITEMS
-   Cooked steak: no flicker, right colour, steam. Yogurt and cookies: right colours in your partner's hand.
+6. STEAM
+   Hold a cooked steak for 10 seconds, the other one watches.
 
-6. JEEP GUN
-   P1 as gunner, P2 driving: is it as smooth as the other way round now?
-   Bullets do 4 times the damage. Too much, too little?
-
-7. HALLS
-   Kill a couple with the jeep gun. The box has to be there for both (if it is missing, wait 3 seconds).
-
-8. WILLAMETTE MAIN ROAD
-   Drive fast toward the warehouse, both in one car, then one car each. There should be zombies on the road ahead.
-
-9. ZOMBIE CHARACTERS
-   Pick a zombie in character select, run with a gun and a melee weapon. He moves like a normal man now.
-
-10. MENU
-   Sandbox: "Teleport" with "Go to partner" right under it.
+7. A QUICK LOOK AT WHAT WAS FIXED LAST TIME
+   Yuu, Ed with his gun, hunks of meat, rockets into the big crowd, zombies on the Willamette road.
 
 Afterwards send P2's log as usual.
