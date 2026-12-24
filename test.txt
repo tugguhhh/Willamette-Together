@@ -1,8 +1,31 @@
-TEST v49g - both players on v49g
+TEST v49h  (both players need v49h; Sandbox for tests 4-6)
 
-1. THE JUMP
-   Start the game and stay on the main menu for about 2 and a half minutes. Around 2:00 the scene fades to black and back
-   (about 4 seconds in all). The logo, the text and the snow stay. No zombie should jump.
-2. Start: the scene fades in from black behind the logo and the menu.
-3. Stay on JOIN A GAME over the 2 minute mark: same fade, the logo must not flash up.
-4. Everything in TEST_v49c.txt still needs a run (paused car, Leisure Park, beam gun, Frank, updater).
+1. BEAM GUN KILLS - both players, one at a time: note the kill counter,
+   beam a group. The number must go up right away for the shooter.
+   The other player's number must not change. Same with the Rocket Launcher.
+
+2. BEAM GUN CHARGE - hold the charge, look at the glow: it must sit at the
+   very end of the barrel. Look at your partner's gun while he charges too.
+
+3. PAUSE - P1 pauses for 20 s, compare clocks. Then P2 pauses for 20 s,
+   compare again. Then in Leisure Park with the Halls there: the player who
+   was there FIRST pauses, the other drives round. The Halls must stay.
+
+4. SANDBOX: UNBREAKABLE CARS - turn it on, ram walls and zombies for a minute.
+   Turn it off: the car must take damage again.
+
+5. SANDBOX: SPAWN VEHICLE - each of the 3, by P1 and by P2. Both must see it.
+   Drive one with the partner watching, then ride together.
+   Extra: spawn one while the partner is in another area, then let him come.
+
+6. SANDBOX: GO TO PARTNER - same area, then from a different area,
+   then while the partner sits in a car.
+
+7. CHARACTER SELECT - wear anyone but Frank: no camera on him, on both
+   screens, standing and in photo mode. Back to Frank: camera is back.
+
+8. LONG SESSION - 10+ minutes in Leisure Park killing zombies. A zombie frozen
+   in place should fall over within about 2 seconds. If one stays: both press
+   F1 next to it.
+
+Send both pos.log files.
