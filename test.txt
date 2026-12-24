@@ -1,24 +1,30 @@
-TEST v49i  (both players need v49i; Sandbox)
+TEST v49j  (both players need v49j)
 
-1. SPAWN VEHICLE
-   - Box truck and Jeep: spawn each one, get in, drive, get out. Nobody
-     should jump out of them and they must not drive off by themselves.
-     Partner drives it, then ride together.
-   - Motorcycle (new: the real one) and Bicycle (the old entry, renamed).
-   - White sedan on P1: must be the normal car now, not the patty wagon.
-     Look at the sedans in the maintenance tunnels too.
+1. CHARACTERS (Sandbox) - wear Heather, Susan or Jessie: stand, walk, run,
+   stop. She must move like a woman, on both screens, at Frank's speed.
+   Then a man (Burt), a zombie (em00), Paul, Cliff. Hit something, pick up
+   a weapon, get in a car, go to another area. Back to Frank: normal,
+   with his camera.
 
-2. CHARACTERS - wear a few (men, women, a psychopath) with EMPTY hands:
-   stand still for 20 s, walk, run. Arms must hang and swing normally,
-   on both screens. Then pick up a weapon, attack, drop it, get in a car.
-   Back to Frank: he must hold his camera as always.
+2. JEEP GUN (Sandbox) - spawn a Jeep. P1 drives, P2 gets in after him.
+   P2: stands at the gun, mouse / right stick aims, left mouse / RT fires,
+   "+" in the middle. Kill zombies while P1 drives. Do the kills count?
+   P1: sees P2 stand there, turn, and shoot, and hears it.
+   Swap seats and do it again. Get out: the camera must be normal again.
 
-3. DELETE MENU + CHAT - press Enter on Travel, Spawn vehicle, Go to partner
-   and Clock jump 5 times each: the chat box must not appear.
-   Then close the menu and press Enter: the chat must still open.
+3. PAUSE IN THE PASSENGER SEAT - normal car. Passenger pauses 10 s, driver
+   drives far away. The passenger must stay in the seat. Also once with
+   the driver getting out while the passenger is paused.
 
-4. UNBREAKABLE CARS on: ram walls with the box truck and the jeep.
+4. CHARACTER SELECT - Sandbox: open for everyone.
+   Standard without Seven Days Together: still LOCKED.
 
-5. F6: the note says "Beam Gun" / "Rocket Launcher", no "(test)".
+5. PLAY SOLO (new on the main menu) - pick Standard, START. It must go into
+   Infinity by itself. Unlock something alone (kill Jeff, or eat for
+   Fatass) and check it counts.
+   MOD OFF is the old SOLO: the plain game.
+
+6. A SAVE WITHOUT INFINITY MODE - if someone has one: host or join. It must
+   start by itself like everybody else's.
 
 Send both pos.log files.
