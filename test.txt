@@ -1,30 +1,44 @@
-TEST 1.0rc44 (v49o)  -  both players need this version
+TEST 1.0rc45 (v49p)  -  both players need this version
 
-This is the RELEASE build. No new content since v49m. It adds crash protection and fixes hidden timing bugs, so the test is a normal
-session. Anything that feels different from v49m is what I need to hear about.
+Most important first. If you only have half an hour, do 1 to 5.
 
-1. STARTING UP
-   Start the game on both PCs. It should reach the title screen as fast as before.
-   Both PCs have to show version 1.0rc44. If one still shows v49-something you can't join each other.
+1. ROCKETS (the crash, benches, sound)
+   Willamette, Brock fight: P1 fires rockets into the biggest crowd, ten or more. No crash on either PC.
+   Entrance Plaza: shoot the benches. They should fly right at the blast and lie in the same places on both screens.
+   Tunnels, truck Carlito: rocket him with P2 close by. P2 keeps sound. If P2's sound does go out, wait 3 seconds:
+   it should come back by itself without pausing. Tell me the time if it happens.
+   His snack lies on the ground for both.
 
-2. A LONG NORMAL SESSION, 45 minutes or more, Sandbox or Standard
-   Zombies in crowds, a survivor, a psychopath, a car, the jeep gun, the helicopter, Willamette.
-   Go through plenty of loading screens, together and apart.
-   Watch for: anything freezing in place, vanishing, or a short stutter that wasn't there before.
-   Also check that you hear each other's footsteps, voices and weapons, and that you see the item in your
-   partner's hand and in the hands of zombies that carry one.
+2. ZOMBIE DROPS
+   Helipad and Paradise Plaza: kill zombies that hold meat, together and alone while the other one is elsewhere in the same area.
+   After about 3 seconds both should see the same pieces on the ground. Pick one up: gone for both.
+   Watch for: meat that comes back after you took it, or a zombie one of you can't see.
 
-3. LEAVING AND COMING BACK
-   P2 closes the game completely in the middle of a run, starts it again and rejoins. Do it twice.
-   Then P1 goes to the title screen while P2 is playing.
+3. PEOPLE IN WILLAMETTE
+   Warehouse: both see Yuu. Kill him, then P1 teleports out and P2 stays: he must not come back.
+   Brock: both see Ed with his machine gun. Look at the other added survivors too.
 
-4. SOLO AND VANILLA
-   Five minutes of each.
+4. CARS THROUGH A LOADING ZONE
+   Leisure Park to the tunnels, one car each. Within about 2 seconds you should see your partner's car around him in the new
+   area, and the one he left in should not stay behind at the zone. Drive back too.
 
-5. QUITTING
-   Quit from the title screen on both PCs. The game should close without an error window.
+5. HELD ITEMS
+   Cooked steak: no flicker, right colour, steam. Yogurt and cookies: right colours in your partner's hand.
 
-If something new goes wrong: make an empty file named shield.txt in the coop_probe folder on that PC and start again.
-That turns off the crash protection only. Tell me if the problem went away.
+6. JEEP GUN
+   P1 as gunner, P2 driving: is it as smooth as the other way round now?
+   Bullets do 4 times the damage. Too much, too little?
+
+7. HALLS
+   Kill a couple with the jeep gun. The box has to be there for both (if it is missing, wait 3 seconds).
+
+8. WILLAMETTE MAIN ROAD
+   Drive fast toward the warehouse, both in one car, then one car each. There should be zombies on the road ahead.
+
+9. ZOMBIE CHARACTERS
+   Pick a zombie in character select, run with a gun and a melee weapon. He moves like a normal man now.
+
+10. MENU
+   Sandbox: "Teleport" with "Go to partner" right under it.
 
 Afterwards send P2's log as usual.
