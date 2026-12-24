@@ -1,11 +1,8 @@
-TEST v49e - both players on v49e
+TEST v49g - both players on v49g
 
-1. FIRST START
-   Start the game. The very first main menu should be the night one, with the logo and snow. No need to play a game first.
-2. Start a game, quit to the title. Still night.
-3. Close the game and start it 2 more times. Night every time, no freeze or crash before the menu.
-4. ACHIEVEMENTS page: the progress bar now fills up (the filled part was invisible).
-5. HOST, JOIN, ACHIEVEMENTS: the logo hides on JOIN and ACHIEVEMENTS and comes back.
-6. Everything in TEST_v49c.txt still needs a run (paused car, Leisure Park, beam gun, Frank, updater).
-
-If the first menu is the old one, send the newest coop_probe\<number>\pos.log. It says why.
+1. THE JUMP
+   Start the game and stay on the main menu for about 2 and a half minutes. Around 2:00 the scene fades to black and back
+   (about 4 seconds in all). The logo, the text and the snow stay. No zombie should jump.
+2. Start: the scene fades in from black behind the logo and the menu.
+3. Stay on JOIN A GAME over the 2 minute mark: same fade, the logo must not flash up.
+4. Everything in TEST_v49c.txt still needs a run (paused car, Leisure Park, beam gun, Frank, updater).
