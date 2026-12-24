@@ -1,17 +1,11 @@
-TEST v49d - both players on v49d
+TEST v49e - both players on v49e
 
-1. MAIN MENU
-   Start the game. It should be night: lamps lit, snow falling, the Willamette Together logo top right, the menu on the left.
-   Is it too dark, too bright, or washed out? Is there enough snow? Is the logo sharp?
-2. MENU PAGES
-   Open HOST A GAME, JOIN A GAME and ACHIEVEMENTS. The logo hides on JOIN and ACHIEVEMENTS and comes back on the main menu.
-   Leave the menu up for 3 minutes. Nothing should flash or go black.
-3. BACK TO THE MENU
-   Start a game, quit to the title. The night menu should be there again. Then try SOLO once: the game's own menu must be readable.
-4. SPEED
-   The menu should feel as smooth as before on the laptop.
-5. LAPTOP UPDATE (after you push)
-   It downloads about 11 MB and builds the night menu from its own game files.
+1. FIRST START
+   Start the game. The very first main menu should be the night one, with the logo and snow. No need to play a game first.
+2. Start a game, quit to the title. Still night.
+3. Close the game and start it 2 more times. Night every time, no freeze or crash before the menu.
+4. ACHIEVEMENTS page: the progress bar now fills up (the filled part was invisible).
+5. HOST, JOIN, ACHIEVEMENTS: the logo hides on JOIN and ACHIEVEMENTS and comes back.
 6. Everything in TEST_v49c.txt still needs a run (paused car, Leisure Park, beam gun, Frank, updater).
 
-A screenshot of the menu helps most. Then the newest coop_probe\<number>\pos.log from both.
+If the first menu is the old one, send the newest coop_probe\<number>\pos.log. It says why.
