@@ -1,30 +1,27 @@
-TEST v49j  (both players need v49j)
+TEST v49l  (both players need v49l; it has v49k's fixes too)
 
-1. CHARACTERS (Sandbox) - wear Heather, Susan or Jessie: stand, walk, run,
-   stop. She must move like a woman, on both screens, at Frank's speed.
-   Then a man (Burt), a zombie (em00), Paul, Cliff. Hit something, pick up
-   a weapon, get in a car, go to another area. Back to Frank: normal,
-   with his camera.
+1. JEEP GUN (Sandbox, spawn a Jeep) - P1 drives, P2 gets in after him.
+   - P2 must SIT at the gun with both hands on its grips.
+   - Turn all the way round, aim up and down: the gun and its seat must
+     turn with him, and the shots must come out of its barrel.
+   - Look at it on both screens, standing still and driving.
+   - Swap: P2 drives, P1 on the gun. Get out: camera normal again.
 
-2. JEEP GUN (Sandbox) - spawn a Jeep. P1 drives, P2 gets in after him.
-   P2: stands at the gun, mouse / right stick aims, left mouse / RT fires,
-   "+" in the middle. Kill zombies while P1 drives. Do the kills count?
-   P1: sees P2 stand there, turn, and shoot, and hears it.
-   Swap seats and do it again. Get out: the camera must be normal again.
+2. VANILLA (new gamemode: HOST A GAME or SOLO, Gamemode < Vanilla >)
+   - Difficulty and time rows must be gone, and P2's lobby must say Vanilla.
+   - In the game, none of this may be there: reward guns in the Security
+     Room, Servbot masks, extra food, extra survivors / psychopaths,
+     soldier or cultist patrols, running zombies, rain or snow, the way
+     out to the parking lot at the Entrance Plaza doors, the hideout and
+     tunnel doors in Leisure Park.
+   - Delete menu: only revive, name tag, partner location, clock and hint
+     (and Remove player for the host). No character select, no cheats.
+   - Must still work: zombies, survivors, psychopaths, doors, items and
+     cars in sync, revive, chat, riding together.
+   - Then go back to the title and start a Standard game: everything of
+     ours must be back.
 
-3. PAUSE IN THE PASSENGER SEAT - normal car. Passenger pauses 10 s, driver
-   drives far away. The passenger must stay in the seat. Also once with
-   the driver getting out while the passenger is paused.
-
-4. CHARACTER SELECT - Sandbox: open for everyone.
-   Standard without Seven Days Together: still LOCKED.
-
-5. PLAY SOLO (new on the main menu) - pick Standard, START. It must go into
-   Infinity by itself. Unlock something alone (kill Jeff, or eat for
-   Fatass) and check it counts.
-   MOD OFF is the old SOLO: the plain game.
-
-6. A SAVE WITHOUT INFINITY MODE - if someone has one: host or join. It must
-   start by itself like everybody else's.
+3. MAIN MENU - "SOLO": "Play on your own, no partner required". Start a
+   Standard run alone.
 
 Send both pos.log files.
