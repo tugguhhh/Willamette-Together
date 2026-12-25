@@ -1,25 +1,22 @@
-TEST 1.0rc49 (v49t)  -  both players need this version
+TEST 1.0rc50 (v49u)  -  both players need this version
 
-1. JEEP (Leisure Park), P2 drives, P1 on the gun, then swap
-   Gunner: aim backwards over the bonnet and all the way round, up and down, standing and at full speed. You stay visible.
-   Gunner: the driver sits still in his seat, one name tag.
-   Both: the muzzle flash stays at the barrel, also at full speed and in turns. On the driver's screen too.
+1. SKILL MOVES (the big one)
+   P1 does a disembowel, a suplex, a face crusher, a giant swing, a neck twist and a zombie ride, P2 stands close and watches. Then swap.
+   The zombie must go through the whole move with the player, and stay lying where it ended. It must not fall early, stand up again or vanish.
+   Once with several zombies round you. Once with one that is just grabbing the other player.
 
-2. CASKS AND BINS (Leisure Park)
-   The gunner shoots the wine casks and the bins. The driver must see each one burst into pieces, not just vanish. Then swap.
+2. DODGE ROLL
+   Delete menu > Dodge roll: Off. Double tap any direction, keys and stick: no roll. Jumping, running and the other skills as before.
+   Back to On: it rolls. Off, then restart the game: still Off.
+   (With it off, a double tap while falling from high up still does the safe landing.)
 
-3. BENCHES AND PLANTS (Entrance Plaza)
-   Rocket a group while the other one watches, then swap. Look at the flight, not only where they land.
+3. JEEP HAIR (Leisure Park)
+   P2 drives, P1 on the gun, aims backwards and all the way round. Driver: look from behind, from the front and from the sides. Then swap.
 
-4. HINTS
-   Play with the pad: the hint says L3+R3. Press a key: it says Delete. Pull the pad out and press a key: Delete.
-   The same in the Delete menu, and "Hold B" / "Hold E" when reviving.
+4. NEW PLAYER, once, before the release
+   Run DRCoopSetup.exe into an empty folder on the laptop, start it, let it update, open a lobby and join.
 
-5. CONTROLLER AND SOUND
-   Plug in, unplug, plug in during a run and on the title screen: no freeze, the sound goes on.
-   Rockets for a minute: the sound doesn't cut out.
+5. HALF AN HOUR OF NORMAL PLAY
+   Area changes together and apart, one leaves and comes back, one dies and is revived.
 
-6. IN PASSING
-   P2 follows P1 to the Entrance Plaza once more and runs the stairs.
-
-Afterwards send P2's log as usual.
+If the game ever closes by itself: send coop_probe\crash_report.txt and the newest pos.log.
