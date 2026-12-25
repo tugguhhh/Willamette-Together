@@ -1,24 +1,27 @@
-TEST 1.0rc52 (v49w)  -  both players need this version
+TEST 1.0rc53 (v49x)  -  both players need this version
 
 1. WELCOME BOX
-   Start the game: the box comes up before HOST A GAME. Close it with Enter, A on the pad, or a click.
-   Quit and start again: it does not come back.
-   (To see it again: delete the line "welcomed 1" in coop_probe\local.txt.)
+   Start the game. The box comes up once more on both PCs: the text is clear, nothing over it, the snow falls behind it.
 
-2. END OF A CO-OP RUN
-   Die, or let the time run out. The survival time shows, press a button: black for a moment, then the title. No save question.
-   Then start another game together: Infinity Mode opens as usual.
-   One SOLO run to its end: the game still asks to save there, as before.
+2. JEEP (Leisure Park)
+   No text prompt when you sit down at the gun.
+   Drive into the maintenance tunnels and back out, still in the jeep: only your jeep, none at the spawn.
+   Then leave the jeep in the tunnels and walk back: one stands at the spawn again.
+   One player stays in Leisure Park, the other drives out and back in: still only one jeep, on both screens.
 
-3. BOXES (the big one): the three Halls in Leisure Park
-   P2 kills one from the jeep's gun, one on foot. P1 kills the third.
-   After each death, before anyone opens it: exactly ONE box, SHUT, in the same place on both screens.
-   Then one player opens it: it opens for the other one too, and each item is there once.
-   Let P2 open one and P1 open another.
-   The same with one other psychopath and one survivor killed by the player who came into the area second.
+3. LAWN MOWER
+   P1 pushes it, P2 watches: it goes along with him and stays where he lets go. Then swap.
+   Push a shopping cart too, if you find one you can push.
 
-4. JEEP HAIR (Leisure Park)
-   P2 drives fast, P1 on the gun, aims forwards, backwards and to the sides. Driver: P1's hair, clothes and head stay together.
-   Gunner: look at the driver's hair too. Then swap.
+4. WILLAMETTE
+   Drive into a green military vehicle, slowly and fast: you bounce off.
+   Jeep gun at the helicopter: a flash on it for every hit, about 30 hits bring it down, on both screens.
+   The shelves in the shop by the red car stay still.
+
+5. REVIVE AND HELICOPTER
+   Get revived: he stands up without the odd stumble. Same when getting out of the helicopter you can fly.
+
+6. JEEP HEALTH
+   It can be wrecked now: about 15 minutes of driving through crowds in Willamette, sooner with rockets.
 
 Afterwards send P2's log. If the game ever closes by itself: coop_probe\crash_report.txt as well.
