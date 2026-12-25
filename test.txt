@@ -1,22 +1,24 @@
-TEST 1.0rc50 (v49u)  -  both players need this version
+TEST 1.0rc52 (v49w)  -  both players need this version
 
-1. SKILL MOVES (the big one)
-   P1 does a disembowel, a suplex, a face crusher, a giant swing, a neck twist and a zombie ride, P2 stands close and watches. Then swap.
-   The zombie must go through the whole move with the player, and stay lying where it ended. It must not fall early, stand up again or vanish.
-   Once with several zombies round you. Once with one that is just grabbing the other player.
+1. WELCOME BOX
+   Start the game: the box comes up before HOST A GAME. Close it with Enter, A on the pad, or a click.
+   Quit and start again: it does not come back.
+   (To see it again: delete the line "welcomed 1" in coop_probe\local.txt.)
 
-2. DODGE ROLL
-   Delete menu > Dodge roll: Off. Double tap any direction, keys and stick: no roll. Jumping, running and the other skills as before.
-   Back to On: it rolls. Off, then restart the game: still Off.
-   (With it off, a double tap while falling from high up still does the safe landing.)
+2. END OF A CO-OP RUN
+   Die, or let the time run out. The survival time shows, press a button: black for a moment, then the title. No save question.
+   Then start another game together: Infinity Mode opens as usual.
+   One SOLO run to its end: the game still asks to save there, as before.
 
-3. JEEP HAIR (Leisure Park)
-   P2 drives, P1 on the gun, aims backwards and all the way round. Driver: look from behind, from the front and from the sides. Then swap.
+3. BOXES (the big one): the three Halls in Leisure Park
+   P2 kills one from the jeep's gun, one on foot. P1 kills the third.
+   After each death, before anyone opens it: exactly ONE box, SHUT, in the same place on both screens.
+   Then one player opens it: it opens for the other one too, and each item is there once.
+   Let P2 open one and P1 open another.
+   The same with one other psychopath and one survivor killed by the player who came into the area second.
 
-4. NEW PLAYER, once, before the release
-   Run DRCoopSetup.exe into an empty folder on the laptop, start it, let it update, open a lobby and join.
+4. JEEP HAIR (Leisure Park)
+   P2 drives fast, P1 on the gun, aims forwards, backwards and to the sides. Driver: P1's hair, clothes and head stay together.
+   Gunner: look at the driver's hair too. Then swap.
 
-5. HALF AN HOUR OF NORMAL PLAY
-   Area changes together and apart, one leaves and comes back, one dies and is revived.
-
-If the game ever closes by itself: send coop_probe\crash_report.txt and the newest pos.log.
+Afterwards send P2's log. If the game ever closes by itself: coop_probe\crash_report.txt as well.
