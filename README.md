@@ -37,5 +37,6 @@ Steam running and an internet connection
 Shout outs
 
 grimdoomer, for DeadRisingEx, which this mod runs on
-Watchdog, whose Nightmare Zombies work showed how to make zombies run
-My friend who playtested this with me
+Stip0 for watchdog and his direct assistance with specific functions/textures
+DJClayface for hours and hours and hours of playtesting
+Many of my followers for excellent suggestions during development
