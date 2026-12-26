@@ -2,6 +2,8 @@ Willamette Together adds two-player online co-op to the original Dead Rising on 
 
 This is version 1.0. It's been playtested a lot, but expect some bugs and the odd crash. If you hit one, run send_logs.bat in the mod's folder and send me the zip it puts on your desktop.
 
+VirusTotal: https://www.virustotal.com/gui/file/d31f8782b824e0dd0428a1977daf91a5d265de8b3f5ccfbee9269e1c12aaf8a7
+
 Installation instructions
 
 Install Dead Rising on Steam and start it once.
