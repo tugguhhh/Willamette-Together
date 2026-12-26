@@ -1,4 +1,4 @@
-Willamette Together adds two-player online co-op to the original Dead Rising on PC. You and a friend play Infinity Mode together, sharing the same zombies, survivors, psychopaths, items and vehicles. You can also leave the mall and explore a snowy Willamette. The mod runs from its own copy of the game, so your Steam install and saves aren't touched.
+Willamette Together adds two-player online co-op to the original Dead Rising on PC. You and a friend play Infinity Mode together, sharing the same zombies, survivors, psychopaths, items and vehicles. You can also leave the mall and explore Willamette. The mod runs from its own copy of the game, so your Steam install and saves aren't touched.
 
 This is version 1.0. It's been playtested a lot, but expect some bugs and the odd crash. If you hit one, run send_logs.bat in the mod's folder and send me the zip it puts on your desktop.
 
