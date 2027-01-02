@@ -1,4 +1,4 @@
-WILLAMETTE TOGETHER 1.0.5
+WILLAMETTE TOGETHER 1.0.6
 
 Found a bug, or the game closed by itself?
 
